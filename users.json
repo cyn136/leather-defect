@@ -1,0 +1,33 @@
+{
+  "cyn": "12345678",
+  "cn": {
+    "pwd": "0a0e5c3fa046685dc6e67fe51f9f85b2bedf02f4adca9a5dac523f44d0345548",
+    "phone": "18747272265",
+    "email": "",
+    "reg_time": "2026-12-23 15:54:17",
+    "points": 26200,
+    "vip": true,
+    "login_count": 11,
+    "avatar": "cn.png"
+  },
+  "FJ": {
+    "pwd": "fb2f773f32bed8fe394f49b37238cab1f6d03d238135149909c042e89135132f",
+    "phone": "12332456243",
+    "email": "",
+    "reg_time": "2026-12-23 17:31:42",
+    "points": 44952,
+    "vip": true,
+    "login_count": 8,
+    "avatar": "FJ.png"
+  },
+  "glr": {
+    "pwd": "c94ec348930cf3cd91f81eb1dbbd91bc77c74f6a4005238147cf46e70e5ec785",
+    "phone": "12577785489",
+    "email": "",
+    "reg_time": "2026-12-23 18:27:04",
+    "points": 1182,
+    "vip": true,
+    "login_count": 2,
+    "avatar": ""
+  }
+}

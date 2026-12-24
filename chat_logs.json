@@ -1,0 +1,195 @@
+[
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "为啥只能冲1000块",
+    "time": "2026-12-23 17:45:46",
+    "read": true,
+    "read_by_dev": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "傻叉",
+    "time": "2026-12-23 17:46:06",
+    "read": true,
+    "read_by_user": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "扎啤",
+    "time": "2026-12-23 17:46:36",
+    "read": true,
+    "read_by_dev": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "你幼稚不幼稚，能用用不能用滚犊子",
+    "time": "2026-12-23 17:47:01",
+    "read": true,
+    "read_by_user": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "说一次推出一次，消息来了又没有提示，会不会做到底，退钱",
+    "time": "2026-12-23 17:47:26",
+    "read": true,
+    "read_by_dev": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "扎啤",
+    "time": "2026-12-23 17:57:15",
+    "read": true,
+    "read_by_dev": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "查了放假啊看不见哈根",
+    "time": "2026-12-23 17:57:50",
+    "read": true,
+    "read_by_dev": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "谢谢您",
+    "time": "2026-12-23 17:58:03",
+    "read": true,
+    "read_by_user": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "下发",
+    "time": "2026-12-23 17:58:43",
+    "read": true,
+    "read_by_dev": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "谢谢您",
+    "time": "2026-12-23 17:58:48",
+    "read": true,
+    "read_by_user": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "谢谢您",
+    "time": "2026-12-23 17:58:54",
+    "read": true,
+    "read_by_user": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "您好",
+    "time": "2026-12-23 17:59:01",
+    "read": true,
+    "read_by_user": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "你好",
+    "time": "2026-12-23 18:02:14",
+    "read": true,
+    "read_by_dev": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "HI老板",
+    "time": "2026-12-23 18:16:13",
+    "read_by_user": true,
+    "read_by_dev": true,
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "你好小妹妹",
+    "time": "2026-12-23 18:16:38",
+    "read_by_user": true,
+    "read_by_dev": true,
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "你好老板",
+    "time": "2026-12-23 18:16:57",
+    "read_by_user": true,
+    "read_by_dev": false,
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "你好老板",
+    "time": "2026-12-23 18:22:03",
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "你好小美女",
+    "time": "2026-12-23 18:22:19",
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "你好",
+    "time": "2026-12-23 18:22:43",
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "我想去尿尿",
+    "time": "2026-12-23 18:24:44",
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "好的好的，慢点尿欧亲",
+    "time": "2026-12-23 18:25:07",
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "在改进一下",
+    "time": "2026-12-23 18:25:37",
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "user",
+    "msg": "你好，修改的怎么样了",
+    "time": "2026-12-23 19:22:42",
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "需要你的帮助",
+    "time": "2026-12-23 19:23:13",
+    "read": true
+  },
+  {
+    "user": "FJ",
+    "sender": "dev",
+    "msg": "你好",
+    "time": "2026-12-23 19:26:34"
+  }
+]

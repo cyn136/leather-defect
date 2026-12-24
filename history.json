@@ -1,0 +1,555 @@
+[
+  {
+    "time": "2026-12-23 17:33:29",
+    "user": "FJ",
+    "file": "Folding marks 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.17
+  },
+  {
+    "time": "2026-12-23 17:37:55",
+    "user": "FJ",
+    "file": "Folding marks 01 (6).jpg",
+    "pred": "loose grains",
+    "conf": 0.1696
+  },
+  {
+    "time": "2026-12-23 17:39:32",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:39:51",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:39:52",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:39:57",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:39:59",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:01",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:02",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:04",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:06",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:10",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:12",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:15",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:15",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:17",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:25",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:31",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:36",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:38",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:38",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:39",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:40",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:41",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:41",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:43",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:43",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:44",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:47",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:50",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:51",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:51",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:52",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:53",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:54",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:55",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:56",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:57",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:58",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:58",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:40:59",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:00",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:01",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:02",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:03",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:03",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:04",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:05",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:06",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:07",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:07",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:09",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:09",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:10",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:11",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:12",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:14",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:15",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:15",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:16",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:18",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:20",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:22",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:22",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:23",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:37",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:42",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:44",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:46",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:46",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:48",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:50",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:41:59",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:43:33",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:43:39",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:43:45",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:43:46",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:43:46",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  },
+  {
+    "time": "2026-12-23 17:43:47",
+    "user": "FJ",
+    "file": "Non defective 01 (1).jpg",
+    "pred": "loose grains",
+    "conf": 0.1783
+  }
+]
