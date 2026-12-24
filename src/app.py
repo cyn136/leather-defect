@@ -4,7 +4,6 @@ import torch.nn as nn
 import torchvision.models as models
 from PIL import Image
 import numpy as np
-import cv2
 from torchvision import transforms
 import base64
 import json
@@ -13,11 +12,9 @@ import random
 import hashlib
 from datetime import datetime
 import pandas as pd
-import uuid
 
 st.set_page_config(page_title="皮革瑕疵识别系统", layout="wide")
 
-# ================== 文件 ==================
 USER_FILE = "users.json"
 LOG_FILE = "login_logs.json"
 HIST_FILE = "history.json"
@@ -25,7 +22,6 @@ CODE_FILE = "sms_codes.json"
 RECHARGE_FILE = "recharge_logs.json"
 EARN_FILE = "earnings.json"
 CHAT_FILE = "chat_logs.json"
-DEV_SESSION_FILE = "dev_sessions.json"
 AVATAR_DIR = "avatars"
 os.makedirs(AVATAR_DIR, exist_ok=True)
 DEV_PWD_HASH = hashlib.sha256("admin888".encode()).hexdigest()
@@ -45,41 +41,43 @@ def save_json(path, data):
 def sha256(s):
     return hashlib.sha256(s.encode()).hexdigest()
 
-def sidebar_bg(side_bg):
-    st.markdown(
-        f"""
-        <style>
-        [data-testid="stSidebar"] > div:first-child {{
-            background: url(data:image/jpeg;base64,{base64.b64encode(open(side_bg, "rb").read()).decode()});
-            background-size: cover; background-position: center;
-        }}
-        .stApp > header + div {{ background: rgba(255,255,255,0.82); border-radius: 12px; padding: 20px; }}
-        [data-testid="stSidebar"] * {{ color: #111 !important; }}
-        </style>
-        """,
-        unsafe_allow_html=True,
-    )
+def sidebar_bg(path):
+    try:
+        st.markdown(
+            f"""
+            <style>
+            [data-testid="stSidebar"] > div:first-child {{
+                background: url(data:image/jpeg;base64,{base64.b64encode(open(path, "rb").read()).decode()});
+                background-size: cover; background-position: center;
+            }}
+            .stApp > header + div {{ background: rgba(255,255,255,0.82); border-radius: 12px; padding: 20px; }}
+            [data-testid="stSidebar"] * {{ color: #111 !important; }}
+            </style>
+            """,
+            unsafe_allow_html=True,
+        )
+    except Exception:
+        pass
 
-def main_bg(main_bg):
-    st.markdown(
-        f"""
-        <style>
-        .stApp {{
-            background: url(data:image/jpeg;base64,{base64.b64encode(open(main_bg, "rb").read()).decode()});
-            background-size: cover; background-position: center; background-attachment: fixed;
-        }}
-        </style>
-        """,
-        unsafe_allow_html=True,
-    )
+def main_bg(path):
+    try:
+        st.markdown(
+            f"""
+            <style>
+            .stApp {{
+                background: url(data:image/jpeg;base64,{base64.b64encode(open(path, "rb").read()).decode()});
+                background-size: cover; background-position: center; background-attachment: fixed;
+            }}
+            </style>
+            """,
+            unsafe_allow_html=True,
+        )
+    except Exception:
+        pass
 
-try:
-    sidebar_bg("bg.jpg")
-    main_bg("bg.jpg")
-except Exception:
-    pass
+sidebar_bg("images/bg.jpg")
+main_bg("images/bg.jpg")
 
-# ================== 模型 ==================
 CLASS_NAMES = ["Folding marks", "Grain off", "Growth marks",
                "loose grains", "non defective", "pinhole"]
 WEIGHT_PATH = "outputs/vgg16_best.pth"
@@ -110,21 +108,42 @@ def predict(model, img):
     top3_val, top3_idx = torch.topk(prob, 3)
     return top3_idx, top3_val, x
 
-def make_cam(model, x, target_idx):
+def make_cam(model, x):
     try:
-        from pytorch_grad_cam import GradCAM
-        from pytorch_grad_cam.utils.model_targets import ClassifierOutputTarget
-        cam = GradCAM(model=model, target_layers=[model.features[-1]])
-        targets = [ClassifierOutputTarget(int(target_idx))]
-        return cam(input_tensor=x, targets=targets)[0]
+        target_layers = [model.features[-1]]
+        output = []
+        def hook(module, inp, out):
+            output.append(out)
+        h = target_layers[0].register_forward_hook(hook)
+        with torch.no_grad():
+            model(x)
+        h.remove()
+        feat = output[0]
+        grad = torch.mean(feat, dim=1)[0]
+        g = grad.cpu().numpy()
+        if g.max() > g.min():
+            g = (g - g.min()) / (g.max() - g.min())
+        g = np.array(Image.fromarray((g * 255).astype(np.uint8)).resize((224, 224))) / 255.0
+        return g
     except Exception:
         return None
 
-# ================== 状态 ==================
+def overlay_cam(img, cam):
+    cam = np.float32(cam)
+    if cam.max() > cam.min():
+        cam = (cam - cam.min()) / (cam.max() - cam.min())
+    cam = np.uint8(255 * cam)
+    rgb = np.zeros((cam.shape[0], cam.shape[1], 3), dtype=np.uint8)
+    rgb[..., 0] = cam
+    rgb[..., 1] = 255 - cam
+    rgb[..., 2] = 80
+    heat = Image.fromarray(rgb).resize((224, 224))
+    base = img.resize((224, 224)).convert("RGB")
+    return Image.blend(base, heat, alpha=0.35)
+
 for k, v in [("logged_in", False), ("username", ""), ("role", "user"),
              ("count", 0), ("show_welcome", False), ("show_qr_d", False),
-             ("charged_files", set()), ("last_result", None),
-             ("session_id", str(uuid.uuid4()))]:
+             ("charged_files", set()), ("last_result", None)]:
     if k not in st.session_state:
         st.session_state[k] = v
 
@@ -201,10 +220,6 @@ def set_login(u, role):
     st.query_params["r"] = role
 
 def do_logout():
-    if st.session_state.role == "dev":
-        sess = load_json(DEV_SESSION_FILE)
-        if sess.get("session_id") == st.session_state.session_id:
-            save_json(DEV_SESSION_FILE, {})
     st.session_state.logged_in = False
     st.session_state.username = ""
     st.session_state.role = "user"
@@ -212,7 +227,6 @@ def do_logout():
     st.query_params.clear()
     st.rerun()
 
-# ================== 弹窗 ==================
 @st.dialog("积分充值")
 def dialog_recharge():
     st.write("1元 = 10积分；自定义金额，到账 = 金额×10")
@@ -251,7 +265,6 @@ def dialog_vip():
         st.success("会员开通成功，识别一次18积分")
         st.rerun()
 
-# ================== 聊天窗口（带头像+名字） ==================
 def chat_html(logs, user, viewer):
     avatar_file = os.path.join(AVATAR_DIR, f"{user}.png")
     if os.path.exists(avatar_file):
@@ -270,13 +283,11 @@ def chat_html(logs, user, viewer):
         msg = c.get("msg", "").replace("<", "&lt;").replace(">", "&gt;")
         sender = c.get("sender")
         if sender == viewer:
-            # 自己靠右
             if viewer == "user":
                 html += f"<div style='text-align:right;margin:8px 0;'>{avatar_html}<b>{user}</b> <span style='display:inline-block;background:#95ec69;padding:8px 12px;border-radius:10px;'>{msg}</span></div>"
             else:
                 html += f"<div style='text-align:right;margin:8px 0;'>{dev_avatar_html}<b>客服-开发者</b> <span style='display:inline-block;background:#95ec69;padding:8px 12px;border-radius:10px;'>{msg}</span></div>"
         else:
-            # 对方靠左
             if viewer == "user":
                 html += f"<div style='text-align:left;margin:8px 0;'>{dev_avatar_html}<b>客服-开发者</b> <span style='display:inline-block;background:#ffffff;border:1px solid #ddd;padding:8px 12px;border-radius:10px;'>{msg}</span></div>"
             else:
@@ -303,7 +314,6 @@ def dialog_chat_dev(user):
         add_chat(user, msg.strip(), "dev")
         st.rerun()
 
-# ================== 登录/注册 ==================
 if not st.session_state.logged_in:
     st.title("皮革瑕疵识别系统 - 欢迎")
     role_tab = st.radio("请选择身份入口", ["普通用户", "开发者"], horizontal=True)
@@ -313,13 +323,8 @@ if not st.session_state.logged_in:
         dev_pwd = st.text_input("开发者密码", type="password", key="dev_pwd_entry")
         if st.button("进入开发者后台"):
             if sha256(dev_pwd) == DEV_PWD_HASH:
-                sess = load_json(DEV_SESSION_FILE)
-                if sess.get("session_id") and sess.get("session_id") != st.session_state.session_id:
-                    st.error("当前已有开发者在其他设备登录，请先退出。")
-                else:
-                    save_json(DEV_SESSION_FILE, {"session_id": st.session_state.session_id})
-                    set_login("开发者", "dev")
-                    st.rerun()
+                set_login("开发者", "dev")
+                st.rerun()
             else:
                 st.error("开发者密码错误")
     else:
@@ -465,14 +470,7 @@ if not st.session_state.logged_in:
                     st.rerun()
     st.stop()
 
-# ================== 开发者后台 ==================
 if st.session_state.role == "dev":
-    sess = load_json(DEV_SESSION_FILE)
-    if sess.get("session_id") and sess.get("session_id") != st.session_state.session_id:
-        st.error("当前已有开发者在其他设备登录，已强制退出。")
-        do_logout()
-        st.stop()
-
     st.title("开发者后台")
     st.caption("仅开发者可见，普通用户不可见")
 
@@ -523,7 +521,6 @@ if st.session_state.role == "dev":
         do_logout()
     st.stop()
 
-# ================== 普通用户主界面 ==================
 cur = st.session_state.username
 ud = get_user(cur)
 rank, total = user_rank(cur)
@@ -551,7 +548,7 @@ with st.sidebar:
     try:
         c1, c2, c3 = st.columns([0.3, 0.8, 0.2])
         with c2:
-            st.image(Image.open("logo.jpg"), use_container_width=True)
+            st.image(Image.open("images/logo.jpg"), use_container_width=True)
     except Exception:
         st.write("Logo未找到")
 
@@ -663,6 +660,12 @@ with tab1:
                 for name, v in res["top3"]:
                     st.write(f"- {name}：{v:.2%}")
             st.success(f"识别完成，本次消耗 {res['cost']} 积分")
+
+            model = load_model()
+            cam_img = make_cam(model, res["x"])
+            if cam_img is not None:
+                overlay = overlay_cam(res["img"], cam_img)
+                st.image(overlay, caption="CAM 热力图叠加", use_container_width=True)
 
     st.divider()
     st.subheader("批量上传")
